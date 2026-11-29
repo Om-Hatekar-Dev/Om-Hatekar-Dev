@@ -221,6 +221,22 @@ I also explore smaller projects and experiments involving:
 
 ---
 
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+---
+
+---
+
 ## 🎯 Currently Learning
 
 - Python programming and problem-solving.
