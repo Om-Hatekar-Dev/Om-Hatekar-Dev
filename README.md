@@ -1,97 +1,138 @@
-<!-- OM HATEKAR | GitHub profile -->
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/main/assets/om-animated-header.svg" width="100%" alt="Om Hatekar — animated profile header" />
 
-  <h3>AI • SOFTWARE • PRODUCT BUILDING</h3>
-  <p><b>BCA Student</b> · India</p>
-  <p>
-    <a href="https://omhatekar.lovable.app/">PORTFOLIO</a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/omhatekar/">LINKEDIN</a> &nbsp;·&nbsp;
-    <a href="https://github.com/Om-Hatekar-Dev?tab=repositories">REPOSITORIES</a>
-  </p>
-  <br/>
+<h1>OM HATEKAR</h1>
+<h3>Developer · AI Explorer · Builder</h3>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=850&color=FF477E&center=true&vCenter=true&width=850&lines=BCA+Student+%7C+India;Exploring+Artificial+Intelligence;Building+Practical+Software;Turning+Ideas+Into+Working+Products" alt="Animated introduction" />
+
+<p>
+  <a href="https://omhatekar.lovable.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/omhatekar/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Om-Hatekar-Dev?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+</p>
+
 </div>
 
 ---
 
-## A little about me
-
-I’m Om — a computer applications student who enjoys turning interesting problems into practical software.
-
-My current direction sits at the intersection of **AI, backend development, and product thinking**. I learn by building prototypes, testing ideas, and improving the fundamentals behind them.
-
-- **Exploring:** AI/ML, Generative AI, Python, and full-stack development
-- **Building with:** Python, APIs, React, and FastAPI
-- **Interested in:** useful products, startups, and responsible technology
-
-## Things I'm building
-
-> These are student projects and evolving prototypes. Their implementation and maturity vary.
+## About Me
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 CarbonNova</h3>
-      <b>Climate-tech marketplace concept</b>
-      <p>Connecting farmers and businesses through a farmer-to-business carbon-credit marketplace, supported by land intelligence and carbon estimation workflows.</p>
-      <sub>AI-assisted land insights · Data collection · Claim review</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ BrandProof</h3>
-      <b>AI brand-governance concept</b>
-      <p>Helping teams review marketing content against approved brand guidelines, facts, and assets.</p>
-      <sub>Guideline knowledge base · Claim checks · Evidence-led feedback</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📄 DocuFlow AI</h3>
-      <b>Document workflow application</b>
-      <p>Exploring document utilities, account workflows, and AI-assisted features in a practical web application.</p>
-      <sub>Web development · APIs · AI integration</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ CyberShanti</h3>
-      <b>MSME cybersecurity concept</b>
-      <p>Aiming to make basic security assessments, risk awareness, and actionable recommendations easier for small businesses.</p>
-      <sub>Security assessment · Python · FastAPI</sub>
-    </td>
-  </tr>
+<tr>
+<td width="54%" valign="middle">
+
+```python
+om_hatekar = {
+    "education": "BCA Student",
+    "location": "India",
+    "interests": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Software Development",
+        "Startups & Product Building"
+    ],
+    "currently_learning": [
+        "Python & Problem Solving",
+        "Generative AI",
+        "Backend Development",
+        "SQL & Databases"
+    ],
+    "approach": "Learn → Build → Improve"
+}
+```
+
+</td>
+<td width="46%" valign="middle" align="center">
+<img src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/main/assets/developer-workspace.svg" width="100%" alt="Illustration of a developer working at a computer"/>
+</td>
+</tr>
 </table>
 
-## My current toolkit
+I'm a BCA student interested in using technology to solve practical problems. I enjoy exploring ideas, building prototypes, learning new tools, and understanding how software products are designed and developed.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,fastapi,sqlite,mysql,git,github,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, React, FastAPI, SQLite, MySQL, Git, GitHub and VS Code" />
-</p>
+---
 
-| Focus | Working knowledge / currently learning |
-|:--|:--|
-| Programming | Python, JavaScript |
-| Web | HTML, CSS, React |
-| Backend | FastAPI, REST APIs |
-| Databases | SQL fundamentals, SQLite, MySQL |
-| AI exploration | OpenCV, Gemini API, LLM integration |
-| Tools | Git, GitHub, VS Code |
+## Selected Projects
 
-## What I'm improving
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Stronger programming and problem-solving fundamentals
-- Machine learning and generative AI foundations
-- Backend engineering, databases, and API design
-- Writing cleaner, testable, maintainable software
+### 🌱 CarbonNova
+**Farmer-to-business carbon-credit marketplace**
 
-## Find me around the web
+A project concept connecting farmers and businesses, supported by AI-assisted land intelligence, carbon estimation, and a manual review process for submitted claims.
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ BrandProof
+**AI-powered brand governance**
+
+A platform concept that checks marketing content against approved brand guidelines, facts, and assets, and highlights potentially outdated or unsupported claims.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 DocuFlow AI
+**Document workflow application**
+
+A web application exploring document utilities, user authentication, and AI-assisted document workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ CyberShanti
+**Cybersecurity for MSMEs**
+
+A project concept focused on accessible security assessments, risk identification, and practical recommendations for small businesses.
+
+</td>
+</tr>
+</table>
+
+<sub>These are evolving student projects and prototypes; implementation status varies.</sub>
+
+---
+
+## Technologies & Tools
 
 <div align="center">
-  <a href="https://omhatekar.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/omhatekar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Om-Hatekar-Dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20repos-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react,fastapi,sqlite,mysql,git,github,vscode&theme=dark" alt="Technologies and developer tools"/>
 </div>
 
-<br/>
+| Area | Current focus |
+|:--|:--|
+| Programming | Python, JavaScript |
+| Frontend | HTML, CSS, React |
+| Backend | FastAPI, REST APIs |
+| Databases | SQL fundamentals, SQLite, MySQL |
+| AI | OpenCV, Gemini API, LLM integration |
+| Tools | Git, GitHub, VS Code |
+
+---
+
+## Current Learning
+
+- Strengthening Python and problem-solving fundamentals
+- Learning AI, machine learning, and generative AI
+- Building backend services and working with APIs
+- Improving database, testing, and software design skills
+
+---
 
 <div align="center">
-  <i>Curious by default. Building to learn. Improving with every iteration.</i>
+
+### LET'S BUILD SOMETHING USEFUL.
+
+<a href="https://omhatekar.lovable.app/">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/omhatekar/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">GitHub Repositories</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:263B65,100:101827&height=100&section=footer" width="100%" alt="Decorative footer"/>
+
 </div>
