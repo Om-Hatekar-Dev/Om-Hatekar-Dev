@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e8a,100:2563eb&height=210&section=header&text=Om%20Hatekar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=BCA%20Student%20%7C%20Aspiring%20AI%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Om Hatekar developer banner"/>
+<img src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/main/assets/om-animated-header.svg" width="100%" alt="Animated Om Hatekar profile header"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Om+Hatekar+%F0%9F%91%8B;BCA+Student+%7C+Aspiring+AI+Developer;Exploring+Artificial+Intelligence;Building+Practical+Technology+Projects;Learning+Something+New+Every+Day" alt="Typing introduction"/>
 
