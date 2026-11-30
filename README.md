@@ -346,6 +346,32 @@ An experimental assistant project exploring voice interaction, automation, and A
 ---
 
 <!-- ========================================================= -->
+<!-- HIGHLIGHTS + DIGITAL IDENTITY                             -->
+<!-- ========================================================= -->
+
+<h2 align="center">🏆 HIGHLIGHTS</h2>
+
+<div align="center">
+
+<a href="https://docs.github.com/developers/overview/github-developer-program">
+<strong>GitHub Developer Program Member</strong>
+</a>
+
+</div>
+
+<h2 align="center">🌐 MY DIGITAL IDENTITY</h2>
+
+<div align="center">
+
+<a href="https://mynickname.com/Om+Hatekar">
+<img src="https://mynickname.com/img.php?nick=Om+Hatekar&sert=2&text=t4" alt="Om Hatekar registered nickname certificate"/>
+</a>
+
+</div>
+
+---
+
+<!-- ========================================================= -->
 <!-- CONNECT WITH ME                                           -->
 <!-- ========================================================= -->
 
