@@ -1,31 +1,26 @@
 
-<!-- ========================================================= -->
-<!-- OM HATEKAR | GITHUB PROFILE README                         -->
-<!-- Repository: Om-Hatekar-Dev/Om-Hatekar-Dev                  -->
-<!-- ========================================================= -->
+<!-- ===================================================== -->
+<!-- OM HATEKAR | GITHUB PROFILE                           -->
+<!-- ===================================================== -->
+
+<a id="top"></a>
+
+<!-- 1. HERO BANNER -->
 
 <div align="center">
 
-<!-- ANIMATED HERO -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,35:101B3B,70:172554,100:050816&text=OM%20HATEKAR&fontColor=00F5FF&fontSize=65&fontAlignY=42&animation=fadeIn&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=63&descSize=15"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=850&lines=print%28%22Hello%2C+World!+I%27m+Om+Hatekar%22%29;Aspiring+AI%2FML+Engineer+%F0%9F%A4%96;Building+Intelligent+Software+Solutions;Exploring+LLMs+%7C+Generative+AI;Turning+Ideas+Into+Real+Products" alt="Animated introduction"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D9A6?style=for-the-badge&labelColor=050816"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-00F5FF?style=for-the-badge&labelColor=050816"/>
-<img src="https://img.shields.io/badge/BASED%20IN-INDIA-FF9933?style=for-the-badge&labelColor=050816"/>
-
-<br/><br/>
 
 </div>
 
-<!-- ========================================================= -->
-<!-- ABOUT ME + HACKER ANIMATION                               -->
-<!-- ========================================================= -->
+<!-- 2. INTRODUCTION - ORIGINAL CONTENT PRESERVED -->
 
-<h2 align="center">⚡ SYSTEM.IDENTITY — WHO AM I?</h2>
+<h2 align="center">
+  ⚡ SYSTEM.IDENTITY — WHO AM I?
+  <a href="https://github.com/Om-Hatekar-Dev">
+    <img align="right" src="https://komarev.com/ghpvc/?username=Om-Hatekar-Dev&style=for-the-badge&color=00D9A6&label=VISITORS"/>
+  </a>
+</h2>
 
 <table>
 <tr>
@@ -67,22 +62,45 @@ I enjoy experimenting with Python, computer vision, APIs, and generative AI whil
 
 <td width="42%" align="center" valign="middle">
 
-<!-- HACKER / CODING ANIMATION -->
+<!-- RIGHT-SIDE CODING ANIMATION -->
+
 <img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated developer coding"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=13&duration=1800&pause=500&color=00F5FF&center=true&vCenter=true&width=280&lines=%3E+Initializing+system...;%3E+Loading+Python...;%3E+Exploring+AI+models...;%3E+Building+the+future...;%3E+System+ready+%E2%9C%93" alt="Terminal animation"/>
+<img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=13&duration=1800&pause=500&color=00F5FF&center=true&vCenter=true&width=350&lines=%3E+Initializing+system...;%3E+Loading+Python...;%3E+Exploring+AI+models...;%3E+Building+the+future...;%3E+System+ready+%E2%9C%93" alt="Terminal animation"/>
 
 </td>
 </tr>
 </table>
 
+<!-- 3. STATUS AND VISITOR BUTTONS -->
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D9A6?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-FF9933?style=for-the-badge&labelColor=050816"/>
+
+<br/><br/>
+
+<a href="https://github.com/Om-Hatekar-Dev">
+<img src="https://img.shields.io/github/followers/Om-Hatekar-Dev?style=for-the-badge&logo=github&label=FOLLOWERS&color=00F5FF"/>
+</a>
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-9D7BFF?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/Om-Hatekar-Dev">
+<img src="https://img.shields.io/badge/PROFILE-VISITORS-00D9A6?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
 ---
 
-<!-- ========================================================= -->
-<!-- PROJECT SHOWCASE                                          -->
-<!-- ========================================================= -->
+<!-- 4. PROJECT SHOWCASE -->
 
 <h2 align="center">🚀 PROJECTS.EXE — SELECTED WORK</h2>
 
@@ -92,65 +110,24 @@ I enjoy experimenting with Python, computer vision, APIs, and generative AI whil
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
 ### 🌱 CarbonNova
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=00D9A6&center=true&vCenter=true&width=300&lines=CARBON+INTELLIGENCE;FARMERS+%2B+BUSINESSES;SUSTAINABLE+FUTURE"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=00D9A6&center=true&vCenter=true&width=300&lines=CARBON+INTELLIGENCE;AGRICULTURE+%2B+AI;GREEN+ECONOMY"/>
 
 </div>
 
 **CarbonNova — AI-Powered Carbon Credit Marketplace**
 
-An AI-powered marketplace connecting farmers with businesses and industries, creating a platform for carbon-credit opportunities. Based in India.
+An AI-powered carbon credit marketplace connecting farmers with businesses and industries. The platform explores carbon-credit opportunities through agricultural land intelligence, carbon estimation, and verification.
 
-`AI/ML` `Carbon Credits` `Agriculture` `Marketplace`
+`AI/ML` `Agriculture` `Carbon Credits` `Marketplace`
 
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-### ◈ BrandProof
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=9D7BFF&center=true&vCenter=true&width=300&lines=AI+BRAND+GOVERNANCE;CONTENT+VERIFICATION;SMART+RISK+DETECTION"/>
-
-</div>
-
-**AI-powered brand governance**
-
-A platform concept designed to evaluate marketing content against approved brand guidelines, assets, and factual claims.
-
-`React` `FastAPI` `LLM APIs`
-
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 📄 DocuFlow AI
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=00F5FF&center=true&vCenter=true&width=300&lines=DOCUMENT+INTELLIGENCE;SMART+DOCUMENT+WORKFLOWS;POWERED+BY+AI"/>
-
-</div>
-
-**AI-powered document platform**
-
-A document application exploring file utilities, authentication, document processing, and AI-assisted workflows.
-
-`React` `FastAPI` `Python` `Qwen`
-
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
 
 </td>
 
@@ -160,7 +137,7 @@ A document application exploring file utilities, authentication, document proces
 
 ### 🛡️ CyberSure
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=FF477E&center=true&vCenter=true&width=300&lines=CYBERSECURITY;NETWORK+SECURITY;THREAT+ASSESSMENT"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=FF477E&center=true&vCenter=true&width=300&lines=CYBER+DEFENSE;THREAT+ASSESSMENT;SECURITY+INTELLIGENCE"/>
 
 </div>
 
@@ -170,19 +147,63 @@ A cybersecurity project focused on identifying security risks and presenting pra
 
 `Python` `FastAPI` `Cybersecurity`
 
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
 
 </td>
 </tr>
 
 <tr>
+
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 📄 DocuFlow AI
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=00F5FF&center=true&vCenter=true&width=300&lines=DOCUMENT+INTELLIGENCE;AI+WORKFLOWS;SMART+PROCESSING"/>
+
+</div>
+
+**AI-powered document platform**
+
+A document application exploring file utilities, authentication, document processing, and AI-assisted workflows.
+
+`React` `FastAPI` `Python` `Qwen`
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<div align="center">
+
+### ◈ BrandProof
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=9D7BFF&center=true&vCenter=true&width=300&lines=AI+BRAND+GOVERNANCE;CONTENT+VERIFICATION;RISK+DETECTION"/>
+
+</div>
+
+**AI-powered brand governance**
+
+A platform concept designed to evaluate marketing content against approved brand guidelines, assets, and factual claims.
+
+`React` `FastAPI` `LLM APIs`
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
+
+</td>
+</tr>
+
+<tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
 ### 🌍 AeroSense AI
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=00D9A6&center=true&vCenter=true&width=300&lines=URBAN+AIR+QUALITY;AQI+MONITORING;ENVIRONMENTAL+INTELLIGENCE"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=00D9A6&center=true&vCenter=true&width=300&lines=AIR+QUALITY;AQI+MONITORING;ENVIRONMENTAL+INTELLIGENCE"/>
 
 </div>
 
@@ -192,7 +213,7 @@ An interactive dashboard for exploring air-quality information, including AQI, P
 
 `Python` `APIs` `Data Visualization`
 
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
 
 </td>
 
@@ -202,7 +223,7 @@ An interactive dashboard for exploring air-quality information, including AQI, P
 
 ### 🤖 Jarvis
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=FFCC66&center=true&vCenter=true&width=300&lines=PERSONAL+AI+ASSISTANT;VOICE+AUTOMATION;SMART+INTERACTION"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=13&duration=1800&pause=500&color=FFCC66&center=true&vCenter=true&width=300&lines=PERSONAL+AI;VOICE+AUTOMATION;SMART+INTERACTION"/>
 
 </div>
 
@@ -212,7 +233,7 @@ An experimental assistant project exploring voice interaction, automation, and A
 
 `Python` `Gemini API` `Automation`
 
-[↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">Explore project →</a>
 
 </td>
 </tr>
@@ -224,75 +245,107 @@ An experimental assistant project exploring voice interaction, automation, and A
 
 ---
 
-<!-- ========================================================= -->
-<!-- GITHUB ANALYTICS                                          -->
-<!-- ========================================================= -->
+<!-- 5. GITHUB DEVELOPER ANALYTICS -->
 
 <h2 align="center">📊 GITHUB.ACTIVITY — DEVELOPER ANALYTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Om-Hatekar-Dev&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=9D7BFF&text_color=E6EDF3&ring_color=00D9A6" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Om-Hatekar-Dev&show_icons=true&rank_icon=github&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=9D7BFF&text_color=E6EDF3"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Om-Hatekar-Dev&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6EDF3" alt="Most used programming languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Om-Hatekar-Dev&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=FF477E&currStreakLabel=00F5FF&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Om-Hatekar-Dev&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6EDF3"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Om-Hatekar-Dev&bg_color=050816&color=00F5FF&line=9D7BFF&point=00D9A6&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=Om-Hatekar-Dev&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=FF477E&currStreakLabel=00F5FF&sideLabels=E6EDF3&dates=8B949E"/>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!-- ORIGINAL CONTRIBUTION SNAKE                               -->
-<!-- ========================================================= -->
+<!-- 6. ORGANIZATION CARD -->
+
+<h2 align="center">🏢 ORGANIZATION.HUB — COLLABORATION</h2>
+
+<div align="center">
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=organizations">
+<img src="https://img.shields.io/badge/GITHUB-ORGANIZATION%20HUB-101827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="100%">
+
+### 🌐 Open Source & Organization Network
+
+Discover my GitHub projects, organization collaborations, and development work.
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=organizations">VIEW ORGANIZATIONS</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- 7. 3D CONTRIBUTION VISUALIZATION -->
+
+<h2 align="center">🌌 3D.CONTRIBUTIONS — DEVELOPER ACTIVITY</h2>
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/main/profile-3d-contrib/profile-night-view.svg" alt="3D GitHub contribution visualization"/>
+
+</div>
+
+---
+
+<!-- 8. CONTRIBUTORS AND SNAKE -->
 
 <h2 align="center">🐍 CONTRIBUTION.SNAKE — THE GAME NEVER ENDS</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
 
 </div>
 
----
-
-<!-- ========================================================= -->
-<!-- TECHNOLOGIES                                              -->
-<!-- ========================================================= -->
-
-<h2 align="center">⚙️ TECH_STACK — TECHNOLOGIES & TOOLS</h2>
+<h3 align="center">👥 PROFILE CONTRIBUTORS</h3>
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Programming languages"/>
-
-### AI / Machine Learning
-
-<img src="https://skillicons.dev/icons?i=opencv,pytorch&theme=dark" alt="AI and machine learning tools"/>
-
-### Frontend & Backend
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,flask&theme=dark" alt="Development frameworks"/>
-
-### Databases & Development Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman&theme=dark" alt="Databases and development tools"/>
+<a href="https://github.com/Om-Hatekar-Dev/Om-Hatekar-Dev/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=Om-Hatekar-Dev/Om-Hatekar-Dev" alt="Profile README contributors"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!-- CURRENT LEARNING                                          -->
-<!-- ========================================================= -->
+<!-- 9. PACMAN CONTRIBUTION GAME -->
+
+<h2 align="center">🎮 PACMAN.CONTRIBUTIONS — EAT THE CONTRIBUTIONS</h2>
+
+<div align="center">
+
+<p><i>Watch Pac-Man travel through your GitHub contribution graph.</i></p>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg"/>
+<img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg" alt="Pacman contribution game"/>
+</picture>
+
+</div>
+
+---
+
+<!-- 10. CURRENTLY LEARNING -->
 
 <h2 align="center">🧠 CURRENTLY.LEARNING — NEXT EVOLUTION</h2>
 
@@ -345,23 +398,17 @@ An experimental assistant project exploring voice interaction, automation, and A
 
 ---
 
-<!-- ========================================================= -->
-<!-- HIGHLIGHTS + DIGITAL IDENTITY                             -->
-<!-- ========================================================= -->
+<!-- 11. HIGHLIGHTS -->
 
-<h2 align="center">🏆 HIGHLIGHTS</h2>
+<h2 align="center">🏆 HIGHLIGHTS & ACHIEVEMENTS</h2>
 
 <div align="center">
 
 <a href="https://docs.github.com/developers/overview/github-developer-program">
-<strong>GitHub Developer Program Member</strong>
+<img src="https://img.shields.io/badge/GITHUB-DEVELOPER%20PROGRAM-00F5FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
-
-<h2 align="center">🌐 MY DIGITAL IDENTITY</h2>
-
-<div align="center">
+<br/><br/>
 
 <a href="https://mynickname.com/Om+Hatekar">
 <img src="https://mynickname.com/img.php?nick=Om+Hatekar&sert=2&text=t4" alt="Om Hatekar registered nickname certificate"/>
@@ -371,9 +418,7 @@ An experimental assistant project exploring voice interaction, automation, and A
 
 ---
 
-<!-- ========================================================= -->
-<!-- CONNECT WITH ME                                           -->
-<!-- ========================================================= -->
+<!-- 12. CONNECTION PROTOCOL -->
 
 <h2 align="center">🌐 CONNECT.PROTOCOL — LET'S CONNECT</h2>
 
@@ -386,43 +431,91 @@ An experimental assistant project exploring voice interaction, automation, and A
 <div align="center">
 
 <a href="https://github.com/Om-Hatekar-Dev">
-<img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/omhatekar/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://omhatekar.lovable.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=00F5FF" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=00F5FF"/>
 </a>
 
 <a href="mailto:omhatekar222@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-9D7BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
+<a href="https://t.me/">
+<img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Om-Hatekar-Dev&style=for-the-badge&color=00D9A6&label=PROFILE+VISITORS" alt="Profile views"/>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!-- FOOTER                                                    -->
-<!-- ========================================================= -->
+<!-- 13. THANK YOU ANIMATION -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Building+today.+Innovating+tomorrow.;Code+is+my+tool.+Innovation+is+my+goal.;Thanks+for+visiting+my+digital+space!+%E2%9C%A8" alt="Animated footer message"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING+MY+PROFILE!;KEEP+LEARNING.+KEEP+BUILDING.;LET'S+CREATE+SOMETHING+AMAZING!"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:050816&height=120&section=footer"/>
+
+</div>
+
+---
+
+<!-- 14. MORE PROJECTS / REPOSITORIES -->
+
+<h2 align="center">📂 PROJECT.EXPLORER — MORE REPOSITORIES</h2>
+
+<div align="center">
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-00F5FF?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
+<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=Om-Hatekar-Dev&theme=algolia&hide_border=true"/>
+</a>
+
+</div>
+
+---
+
+<!-- 15. CONTRIBUTIONS IN THE LAST YEAR -->
+
+<h2 align="center">📅 MY CONTRIBUTIONS — LAST YEAR</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Om-Hatekar-Dev&theme=github_dark" alt="Yearly contribution summary"/>
+
+</div>
+
+---
+
+<!-- 16. CONTRIBUTION CALENDAR / ACTIVITY -->
+
+<h2 align="center">📈 CONTRIBUTION.GRAPH — ACTIVITY TIMELINE</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Om-Hatekar-Dev&bg_color=050816&color=00F5FF&line=9D7BFF&point=00D9A6&area=true&hide_border=true" alt="GitHub activity graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="#top">
+<img src="https://img.shields.io/badge/⬆%20BACK%20TO%20TOP-00F5FF?style=for-the-badge&labelColor=050816"/>
+</a>
 
 </div>
