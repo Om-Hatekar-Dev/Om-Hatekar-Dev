@@ -470,18 +470,31 @@ Discover my GitHub projects, organization collaborations, and development work.
 
 <!-- 14. MORE PROJECTS / REPOSITORIES -->
 
-<h2 align="center">📂 PROJECT.EXPLORER — MORE REPOSITORIES</h2>
+
+<h2 align="center">📌 FEATURED PROJECTS — MY REPOSITORIES</h2>
 
 <div align="center">
 
-<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-00F5FF?style=for-the-badge&logo=github"/>
+<a href="https://github.com/Om-Hatekar-Dev/AeroSense-AI">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=AeroSense-AI&theme=algolia"/>
 </a>
 
-<br/><br/>
+<a href="https://github.com/Om-Hatekar-Dev/BRANDPROOF">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=BRANDPROOF&theme=algolia"/>
+</a>
+
+<a href="https://github.com/Om-Hatekar-Dev/IBM_Db2_TechX_Project_Submission">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=IBM_Db2_TechX_Project_Submission&theme=algolia"/>
+</a>
+
+<a href="https://github.com/Om-Hatekar-Dev/HireGenie-AI">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=HireGenie-AI&theme=algolia"/>
+</a>
+
+<br/>
 
 <a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Om-Hatekar-Dev&repo=Om-Hatekar-Dev&theme=algolia&hide_border=true"/>
+<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-00F5FF?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
