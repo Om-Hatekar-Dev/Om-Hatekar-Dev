@@ -102,11 +102,11 @@ I enjoy experimenting with Python, computer vision, APIs, and generative AI whil
 
 </div>
 
-**Farmer-to-business carbon-credit marketplace**
+**CarbonNova — AI-Powered Carbon Credit Marketplace**
 
-A platform concept connecting farmers with business buyers through land intelligence, carbon estimation, and carbon-credit workflows.
+An AI-powered marketplace connecting farmers with businesses and industries, creating a platform for carbon-credit opportunities. Based in India.
 
-`Python` `AI/ML` `Data Intelligence`
+`AI/ML` `Carbon Credits` `Agriculture` `Marketplace`
 
 [↗ Explore my repositories](https://github.com/Om-Hatekar-Dev?tab=repositories)
 
@@ -395,6 +395,10 @@ An experimental assistant project exploring voice interaction, automation, and A
 
 <a href="https://omhatekar.lovable.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=00F5FF" alt="Portfolio"/>
+</a>
+
+<a href="mailto:omhatekar222@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
