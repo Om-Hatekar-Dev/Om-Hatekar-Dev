@@ -30,19 +30,6 @@
   </a>
 
   <br><br>
-
-  <!-- Nickname tag -->
-  <img src="https://img.shields.io/badge/NICKNAME-OM%20HATEKAR-BA68C8?style=for-the-badge"
-       alt="Om Hatekar nickname"/>
-
-  <br><br>
-
-  
-
-</div>
-
-<br>
-
 <!-- ========== END PROFILE HEADER ========== -->
 
 <!-- 1. HERO BANNER -->
@@ -123,22 +110,6 @@ I enjoy experimenting with Python, computer vision, APIs, and generative AI whil
 <img src="https://img.shields.io/badge/LOCATION-INDIA-FF9933?style=for-the-badge&labelColor=050816"/>
 
 <br/><br/>
-
-<a href="https://github.com/Om-Hatekar-Dev">
-<img src="https://img.shields.io/github/followers/Om-Hatekar-Dev?style=for-the-badge&logo=github&label=FOLLOWERS&color=00F5FF"/>
-</a>
-
-<a href="https://github.com/Om-Hatekar-Dev?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-9D7BFF?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://github.com/Om-Hatekar-Dev">
-<img src="https://img.shields.io/badge/PROFILE-VISITORS-00D9A6?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
----
 
 <!-- 4. PROJECT SHOWCASE -->
 
@@ -354,18 +325,6 @@ Discover my GitHub projects, organization collaborations, and development work.
 <img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
 
 </div>
-
-<h3 align="center">👥 PROFILE CONTRIBUTORS</h3>
-
-<div align="center">
-
-<a href="https://github.com/Om-Hatekar-Dev/Om-Hatekar-Dev/graphs/contributors">
-<img src="https://contrib.rocks/image?repo=Om-Hatekar-Dev/Om-Hatekar-Dev" alt="Profile README contributors"/>
-</a>
-
-</div>
-
----
 
 <!-- 9. PACMAN CONTRIBUTION GAME -->
 
