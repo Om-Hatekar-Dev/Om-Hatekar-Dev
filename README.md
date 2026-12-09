@@ -325,19 +325,45 @@ Discover my GitHub projects, organization collaborations, and development work.
 
 <!-- 8. CONTRIBUTORS AND SNAKE -->
 
+
+<!-- CONTRIBUTION SNAKE GAME -->
+
 <h2 align="center">🐍 CONTRIBUTION.SNAKE — THE GAME NEVER ENDS</h2>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-contribution-grid-snake.svg"
+      width="100%">
+  </picture>
+</p>
 
-<img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
+<br>
 
-</div>
-
-<!-- 9. PACMAN CONTRIBUTION GAME -->
+<!-- PACMAN CONTRIBUTION GAME -->
 
 <h2 align="center">🎮 PACMAN.CONTRIBUTIONS — EAT THE CONTRIBUTIONS</h2>
 
-<div align="center">
+<p align="center">
+  <i>Watch Pac-Man travel through your GitHub contribution graph.</i>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg">
+    <img alt="Pacman contribution game"
+      src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg"
+      width="100%">
+  </picture>
+</p>
+
 
 <p><i>Watch Pac-Man travel through your GitHub contribution graph.</i></p>
 
