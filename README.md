@@ -37,8 +37,14 @@
 <!-- Registered Nickname Certificate -->
 
 
-<img src="https://mynickname.com/img.php?nick=Om+Hatekar&sert=24&text=t9" alt="Nickname Om Hatekar is mine." />
+<br>
 
+<div align="center">
+  <img
+    src="https://mynickname.com/img.php?nick=Om+Hatekar&sert=24&text=t9"
+    alt="Nickname Om Hatekar is mine."
+  />
+</div>
 <!-- ========== END PROFILE HEADER ========== -->
 
 <!-- 2. INTRODUCTION - ORIGINAL CONTENT PRESERVED -->
