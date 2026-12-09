@@ -35,14 +35,20 @@
   </a>
 
 <!-- Registered Nickname Certificate -->
+
+<!-- Registered Nickname Certificate -->
 <div align="center">
-  <a href="https://mynickname.com/Om+Hatekar" target="_blank">
-    <img
-      src="https://camo.githubusercontent.com/c2f1bc1d18895a312700a385ebfb3bf1725838831f6d1122a23bdd73837fc656/68747470733a2f2f6d796e69636b6e616d652e636f6d2f696d672e7068703f6e69636b3d4f6d2b486174656b617226736572743d3226746578743d7434"
-      alt="Om Hatekar Registered Nickname Certificate"
-      width="350"
-    />
-  </a>
+
+  <img
+    src="https://camo.githubusercontent.com/c2f1bc1d18895a312700a385ebfb3bf1725838831f6d1122a23bdd73837fc656/68747470733a2f2f6d796e69636b6e616d652e636f6d2f696d672e7068703f6e69636b3d4f6d2b486174656b617226736572743d3226746578743d7434"
+    alt="Om Hatekar Registered Nickname Certificate"
+    width="350"
+  />
+
+  <br>
+
+  <img src="https://img.shields.io/badge/REGISTERED%20NICKNAME-8A2BE2?style=for-the-badge&logoColor=white" />
+
 </div>
 
 <!-- ========== END PROFILE HEADER ========== -->
