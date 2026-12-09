@@ -36,9 +36,6 @@
 
 <!-- Registered Nickname Certificate -->
 <div align="center">
-
-  <h2>🏅 My Registered Nickname</h2>
-
   <a href="https://mynickname.com/Om+Hatekar" target="_blank">
     <img
       src="https://camo.githubusercontent.com/c2f1bc1d18895a312700a385ebfb3bf1725838831f6d1122a23bdd73837fc656/68747470733a2f2f6d796e69636b6e616d652e636f6d2f696d672e7068703f6e69636b3d4f6d2b486174656b617226736572743d3226746578743d7434"
@@ -46,13 +43,6 @@
       width="350"
     />
   </a>
-
-  <p>
-    <a href="https://mynickname.com/Om+Hatekar">
-      Verify my registered nickname certificate
-    </a>
-  </p>
-
 </div>
 
 <!-- ========== END PROFILE HEADER ========== -->
