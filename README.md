@@ -346,6 +346,7 @@ Discover my GitHub projects, organization collaborations, and development work.
 
 <!-- PACMAN CONTRIBUTION GAME -->
 
+
 <h2 align="center">🎮 PACMAN.CONTRIBUTIONS — EAT THE CONTRIBUTIONS</h2>
 
 <p align="center">
@@ -354,26 +355,22 @@ Discover my GitHub projects, organization collaborations, and development work.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
+    <source
+      media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)"
+
+    <source
+      media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg">
-    <img alt="Pacman contribution game"
+
+    <img
       src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg"
+      alt="Pac-Man Contribution Game"
       width="100%">
   </picture>
 </p>
 
 
-<p><i>Watch Pac-Man travel through your GitHub contribution graph.</i></p>
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg"/>
-<img width="100%" src="https://raw.githubusercontent.com/Om-Hatekar-Dev/Om-Hatekar-Dev/output/pacman-contribution-graph.svg" alt="Pacman contribution game"/>
-</picture>
-
-</div>
 
 ---
 
