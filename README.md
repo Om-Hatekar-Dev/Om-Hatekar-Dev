@@ -1,4 +1,80 @@
 
+<!-- ========== ANIMATED PROFILE HEADER ========== -->
+
+<div align="center">
+
+  <!-- Original animated bunny from DIMFLIX -->
+  <img width="300"
+       src="https://raw.githubusercontent.com/DIMFLIX/DIMFLIX/main/assets/main.gif"
+       alt="Animated bunny" />
+
+  <br><br>
+
+  <!-- Animated greeting -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2000&pause=3000&color=E0DFF1&center=true&repeat=false&width=750&height=60&lines=Greetings%2C+wanderer!+I'm+Om+Hatekar!"
+         alt="Greetings! I'm Om Hatekar" />
+  </a>
+
+  <br><br>
+
+  <!-- Social links -->
+  <a href="https://linkedin.com/in/omhatekar/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Om-Hatekar-Dev">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://omhatekar.lovable.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+
+  <br><br>
+
+  <!-- Nickname tag -->
+  <img src="https://img.shields.io/badge/NICKNAME-OM%20HATEKAR-BA68C8?style=for-the-badge"
+       alt="Om Hatekar nickname"/>
+
+  <br><br>
+
+  <!-- Profile visitor counter -->
+  <img src="https://visitcount.itsvg.in/api?id=Om-Hatekar-Dev&label=Profile%20Visitors&color=12&icon=5&pretty=true"
+       alt="Profile visitors"/>
+
+</div>
+
+<br>
+
+<!-- ========== INTRODUCTION WITH COMPUTER ANIMATION ========== -->
+
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+## 👻 A little about me...
+
+Hello! I'm **Om Hatekar**, a BCA student and aspiring **AI/ML Engineer** from India.
+
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Interested in Generative AI, LLMs and automation.
+- 💻 Building projects using Python and modern technologies.
+- 🚀 Interested in startups, entrepreneurship and innovation.
+- 📚 Continuously learning and building real-world solutions.
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+  <img width="100%"
+       src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+       alt="Animated programmer working at a computer"/>
+
+</td>
+</tr>
+</table>
+
+<!-- ========== END PROFILE HEADER ========== -->
+
 <!-- ===================================================== -->
 <!-- OM HATEKAR | GITHUB PROFILE                           -->
 <!-- ===================================================== -->
