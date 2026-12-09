@@ -323,7 +323,6 @@ Discover my GitHub projects, organization collaborations, and development work.
 
 ---
 
-<!-- 8. CONTRIBUTORS AND SNAKE -->
 
 
 <!-- CONTRIBUTION SNAKE GAME -->
@@ -369,7 +368,6 @@ Discover my GitHub projects, organization collaborations, and development work.
       width="100%">
   </picture>
 </p>
-
 
 
 ---
