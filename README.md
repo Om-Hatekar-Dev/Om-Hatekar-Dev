@@ -37,49 +37,13 @@
 
   <br><br>
 
-  <!-- Profile visitor counter -->
-  <img src="https://visitcount.itsvg.in/api?id=Om-Hatekar-Dev&label=Profile%20Visitors&color=12&icon=5&pretty=true"
-       alt="Profile visitors"/>
+  
 
 </div>
 
 <br>
 
-<!-- ========== INTRODUCTION WITH COMPUTER ANIMATION ========== -->
-
-<table>
-<tr>
-<td width="60%" valign="middle">
-
-## 👻 A little about me...
-
-Hello! I'm **Om Hatekar**, a BCA student and aspiring **AI/ML Engineer** from India.
-
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Interested in Generative AI, LLMs and automation.
-- 💻 Building projects using Python and modern technologies.
-- 🚀 Interested in startups, entrepreneurship and innovation.
-- 📚 Continuously learning and building real-world solutions.
-
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-  <img width="100%"
-       src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
-       alt="Animated programmer working at a computer"/>
-
-</td>
-</tr>
-</table>
-
 <!-- ========== END PROFILE HEADER ========== -->
-
-<!-- ===================================================== -->
-<!-- OM HATEKAR | GITHUB PROFILE                           -->
-<!-- ===================================================== -->
-
-<a id="top"></a>
 
 <!-- 1. HERO BANNER -->
 
