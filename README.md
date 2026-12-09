@@ -32,14 +32,6 @@
   <br><br>
 <!-- ========== END PROFILE HEADER ========== -->
 
-<!-- 1. HERO BANNER -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,35:101B3B,70:172554,100:050816&text=OM%20HATEKAR&fontColor=00F5FF&fontSize=65&fontAlignY=42&animation=fadeIn&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=63&descSize=15"/>
-
-</div>
-
 <!-- 2. INTRODUCTION - ORIGINAL CONTENT PRESERVED -->
 
 <h2 align="center">
