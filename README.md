@@ -11,12 +11,17 @@
   <br><br>
 
   <!-- Animated greeting -->
+  
+<!-- Animated Greeting -->
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2000&pause=3000&color=E0DFF1&center=true&repeat=false&width=750&height=60&lines=Greetings%2C+wanderer!+I'm+Om+Hatekar!"
-         alt="Greetings! I'm Om Hatekar" />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=E0DFF1&center=true&vCenter=true&repeat=true&width=750&height=70&lines=Greetings%2C+wanderer!+I'm+Om+Hatekar!"
+      alt="Greetings, wanderer! I'm Om Hatekar!"
+    />
   </a>
+</div>
 
-  <br><br>
 
   <!-- Social links -->
   <a href="https://linkedin.com/in/omhatekar/">
@@ -29,7 +34,27 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 
-  <br><br>
+<!-- Registered Nickname Certificate -->
+<div align="center">
+
+  <h2>🏅 My Registered Nickname</h2>
+
+  <a href="https://mynickname.com/Om+Hatekar" target="_blank">
+    <img
+      src="https://camo.githubusercontent.com/c2f1bc1d18895a312700a385ebfb3bf1725838831f6d1122a23bdd73837fc656/68747470733a2f2f6d796e69636b6e616d652e636f6d2f696d672e7068703f6e69636b3d4f6d2b486174656b617226736572743d3226746578743d7434"
+      alt="Om Hatekar Registered Nickname Certificate"
+      width="350"
+    />
+  </a>
+
+  <p>
+    <a href="https://mynickname.com/Om+Hatekar">
+      Verify my registered nickname certificate
+    </a>
+  </p>
+
+</div>
+
 <!-- ========== END PROFILE HEADER ========== -->
 
 <!-- 2. INTRODUCTION - ORIGINAL CONTENT PRESERVED -->
